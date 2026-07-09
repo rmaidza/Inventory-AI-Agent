@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# Byte-compiled / cache
+__pycache__/
+*.pyc
+
+# Environments
+.venv/
+venv/
+
+# OS
+.DS_Store
+
+# Streamlit
+.streamlit/
